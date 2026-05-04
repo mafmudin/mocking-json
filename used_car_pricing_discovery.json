@@ -1,0 +1,470 @@
+{
+  "name": "layout-pricing-discovery-android",
+  "sections": [
+    {
+      "name": "section-pricing-hero-android",
+      "title": null,
+      "subtitle": null,
+      "widgets": [
+        {
+          "name": "widget-pricing-hero-banner-android",
+          "templateName": "PricingHeroBanner",
+          "data": {
+            "iconUrl": "https://img.olx.co.id/images/pricing_rp_icon.svg",
+            "title": "Temukan Harga Mobilmu!",
+            "subtitle": "Dapatkan perkiraan harga jual & beli instan berdasarkan pasaran OLX."
+          },
+          "metadata": {
+            "style": {
+              "marginTop": "16",
+              "paddingTop": "0",
+              "marginBottom": "0",
+              "paddingBottom": "0",
+              "paddingHorizontal": "16"
+            }
+          },
+          "errorState": null,
+          "dataLoadingContext": {
+            "loadingStrategy": "STATIC",
+            "sources": null
+          }
+        }
+      ],
+      "sections": null,
+      "metadata": {
+        "style": null,
+        "alignment": "horizontal",
+        "separator": false
+      }
+    },
+    {
+      "name": "section-pricing-form-filter-android",
+      "title": null,
+      "subtitle": null,
+      "widgets": [
+        {
+          "name": "widget-pricing-form-filter-android",
+          "templateName": "FormFilterNewCars",
+          "data": {
+            "title": "Cek Harga Mobil",
+            "fields": [
+              {
+                "id": "make",
+                "span": 1,
+                "type": "dropdown",
+                "dependOn": null,
+                "resetFor": [
+                  "m_tipe",
+                  "m_tipe_variant"
+                ],
+                "searchable": true,
+                "headerTitle": "Pilih Merek",
+                "placeholder": "Merek",
+                "popularTitle": "Merek Terfavorit",
+                "trackingDetails": {
+                  "clickEvent": {
+                    "name": "filter_select_make"
+                  },
+                  "propertiesEvent": {
+                    "select_from": "pricing_discovery"
+                  }
+                },
+                "inputPlaceholder": "Cari Merek"
+              },
+              {
+                "id": "m_tipe",
+                "span": 1,
+                "type": "dropdown",
+                "dependOn": "make",
+                "resetFor": [
+                  "m_tipe_variant"
+                ],
+                "searchable": true,
+                "headerTitle": "Pilih Model",
+                "placeholder": "Model",
+                "popularTitle": null,
+                "trackingDetails": {
+                  "clickEvent": {
+                    "name": "filter_select_field"
+                  },
+                  "propertiesEvent": {
+                    "select_from": "pricing_discovery"
+                  }
+                },
+                "inputPlaceholder": "Cari Model"
+              },
+              {
+                "id": "m_tipe_variant",
+                "span": 1,
+                "type": "dropdown",
+                "dependOn": "m_tipe",
+                "resetFor": null,
+                "searchable": false,
+                "headerTitle": "Pilih Tipe",
+                "placeholder": "Tipe",
+                "popularTitle": null,
+                "trackingDetails": {
+                  "clickEvent": {
+                    "name": "filter_select_field"
+                  },
+                  "propertiesEvent": {
+                    "select_from": "pricing_discovery"
+                  }
+                },
+                "inputPlaceholder": null
+              },
+              {
+                "id": "m_transmission",
+                "span": 1,
+                "type": "dropdown",
+                "dependOn": null,
+                "resetFor": null,
+                "searchable": false,
+                "headerTitle": "Pilih Transmisi",
+                "placeholder": "Transmisi",
+                "popularTitle": null,
+                "trackingDetails": {
+                  "clickEvent": {
+                    "name": "filter_select_field"
+                  },
+                  "propertiesEvent": {
+                    "select_from": "pricing_discovery"
+                  }
+                },
+                "inputPlaceholder": null
+              },
+              {
+                "id": "m_year",
+                "span": 1,
+                "type": "dropdown",
+                "dependOn": null,
+                "resetFor": null,
+                "searchable": false,
+                "headerTitle": "Pilih Tahun",
+                "placeholder": "Tahun",
+                "popularTitle": null,
+                "trackingDetails": {
+                  "clickEvent": {
+                    "name": "filter_select_field"
+                  },
+                  "propertiesEvent": {
+                    "select_from": "pricing_discovery"
+                  }
+                },
+                "inputPlaceholder": null
+              },
+              {
+                "id": "location",
+                "span": 1,
+                "type": "dropdown",
+                "dependOn": null,
+                "resetFor": null,
+                "searchable": true,
+                "headerTitle": "Pilih Lokasi",
+                "placeholder": "Lokasi",
+                "popularTitle": "Kota Terfavorit",
+                "trackingDetails": {
+                  "clickEvent": {
+                    "name": "filter_select_field"
+                  },
+                  "propertiesEvent": {
+                    "select_from": "pricing_discovery"
+                  }
+                },
+                "inputPlaceholder": "Cari Kota"
+              }
+            ],
+            "buttons": [
+              {
+                "text": "Cari Harga",
+                "type": "pricing_submit",
+                "actionUrl": "https://api.olx.co.id/pricing/v1/estimate?category=198",
+                "style": {
+                  "backgroundColor": "#3A77FF",
+                  "textColor": "#FFFFFF"
+                },
+                "trackingDetails": {
+                  "clickEvent": {
+                    "name": "filter_complete"
+                  },
+                  "propertiesEvent": {
+                    "category_id": "198",
+                    "select_from": "pricing_discovery"
+                  }
+                }
+              }
+            ],
+            "urlListing": "https://api.olx.co.id/bxp/v3/listing-configurations/search?platform=android&categoryId=198&features=inspection"
+          },
+          "metadata": {
+            "style": {
+              "marginTop": "16",
+              "paddingTop": "16",
+              "marginBottom": "16",
+              "paddingBottom": "16",
+              "paddingHorizontal": "16"
+            }
+          },
+          "errorState": null,
+          "dataLoadingContext": {
+            "loadingStrategy": "STATIC",
+            "sources": null
+          }
+        }
+      ],
+      "sections": null,
+      "metadata": {
+        "style": null,
+        "alignment": "horizontal",
+        "separator": false
+      }
+    },
+    {
+      "name": "section-pricing-info-card-android",
+      "title": null,
+      "subtitle": null,
+      "widgets": [
+        {
+          "name": "widget-pricing-info-card-android",
+          "templateName": "PricingInfoCard",
+          "data": {
+            "title": "Bagaimana Perkiraan Harga Didapat?",
+            "description": "Harga dihitung berdasarkan rata-rata harga mobil serupa yang dijual di OLX dalam 6 bulan terakhir."
+          },
+          "metadata": {
+            "style": {
+              "marginTop": "0",
+              "paddingTop": "0",
+              "marginBottom": "0",
+              "paddingBottom": "0",
+              "paddingHorizontal": "16"
+            }
+          },
+          "errorState": null,
+          "dataLoadingContext": {
+            "loadingStrategy": "STATIC",
+            "sources": null
+          }
+        }
+      ],
+      "sections": null,
+      "metadata": {
+        "style": null,
+        "alignment": "horizontal",
+        "separator": false
+      }
+    },
+    {
+      "name": "section-pricing-result-android",
+      "title": null,
+      "subtitle": null,
+      "widgets": [
+        {
+          "name": "widget-pricing-result-android",
+          "templateName": "PricingResult",
+          "initialVisibility": "hidden",
+          "data": {
+            "disclaimer": "*Harga di atas adalah perkiraan harga untuk mobil normal (bukan bekas banjir, bekas kecelakaan besar, jarak tempuh dimanipulasi & dokumen tidak valid)",
+            "blocks": [
+              {
+                "id": "olx",
+                "variant": "olx",
+                "title": "Harga Jual Rata-Rata",
+                "subtitle": "Post Iklan dan Nego langsung di OLX.",
+                "brandLogoUrl": "https://img.olx.co.id/images/olx_logo.svg",
+                "timeBadge": {
+                  "text": "Terjual dalam : 15 - 45 Hari",
+                  "iconUrl": null
+                },
+                "priceRange": {
+                  "minLabel": "Cukup Baik",
+                  "minValue": "Rp169",
+                  "minUnit": "Jt",
+                  "maxLabel": "Cukup Baik",
+                  "maxValue": "Rp189",
+                  "maxUnit": "Jt"
+                },
+                "conditionExplanation": [
+                  {
+                    "label": "Cukup Baik",
+                    "description": "Jarak tempuh tinggi, pajak kedaluwarsa, beberapa kerusakan di bagian luar & dalam"
+                  },
+                  {
+                    "label": "Sangat Baik",
+                    "description": "Jarak tempuh rendah, pajak lama, kondisi prima"
+                  }
+                ],
+                "ctaButtons": [
+                  {
+                    "text": "Jual Sekarang",
+                    "style": "outline",
+                    "action": "olx://posting?category=198&make=Toyota&model=Veloz",
+                    "sellOptionType": "individual"
+                  },
+                  {
+                    "text": "Lihat Mobil",
+                    "style": "filled",
+                    "action": "olx://search?category=198&make=Toyota&model=Veloz&price_between_285000000_to_340000000",
+                    "sellOptionType": null
+                  }
+                ]
+              },
+              {
+                "id": "olxmobbi",
+                "variant": "olxmobbi",
+                "title": "Harga Jual Instant",
+                "subtitle": "Jual cepat mobilmu ke OLXmobbi, tanpa ribet.",
+                "brandLogoUrl": "https://img.olx.co.id/images/olxmobbi_logo.svg",
+                "timeBadge": {
+                  "text": "Proses Hanya 1 Jam",
+                  "iconUrl": "https://img.olx.co.id/images/camera_icon.svg"
+                },
+                "priceRange": {
+                  "minLabel": "Cukup Baik",
+                  "minValue": "Rp159",
+                  "minUnit": "Jt",
+                  "maxLabel": "Cukup Baik",
+                  "maxValue": "Rp179",
+                  "maxUnit": "Jt"
+                },
+                "conditionExplanation": [
+                  {
+                    "label": "Cukup Baik",
+                    "description": "Jarak tempuh tinggi, pajak kedaluwarsa, beberapa kerusakan di bagian luar & dalam"
+                  },
+                  {
+                    "label": "Sangat Baik",
+                    "description": "Jarak tempuh rendah, pajak lama, kondisi prima"
+                  }
+                ],
+                "ctaButtons": [
+                  {
+                    "text": "Jual Sekarang",
+                    "style": "filled",
+                    "action": "olx://olxmobbi/sell?make=Toyota&model=Veloz",
+                    "sellOptionType": "instant"
+                  }
+                ]
+              }
+            ]
+          },
+          "metadata": {
+            "style": {
+              "marginTop": "16",
+              "paddingTop": "0",
+              "marginBottom": "0",
+              "paddingBottom": "0",
+              "paddingHorizontal": "16"
+            }
+          },
+          "errorState": null,
+          "dataLoadingContext": {
+            "loadingStrategy": "STATIC",
+            "sources": null
+          }
+        }
+      ],
+      "sections": null,
+      "metadata": {
+        "style": {
+          "marginTop": "16"
+        },
+        "alignment": "horizontal",
+        "separator": false
+      }
+    },
+    {
+      "name": "section-pricing-search-history-android",
+      "title": null,
+      "subtitle": null,
+      "widgets": [
+        {
+          "name": "widget-pricing-search-history-android",
+          "templateName": "PricingSearchHistory",
+          "data": {
+            "historyTitle": "Riwayat Pencarian",
+            "popularTitle": "Mobil Paling Banyak Dicari",
+            "history": [
+              {
+                "id": "hist_1",
+                "brand": "Toyota",
+                "model": "Veloz",
+                "year": "2023",
+                "action": "olx://pricing?make=Toyota&model=Veloz&year=2023"
+              },
+              {
+                "id": "hist_2",
+                "brand": "Honda",
+                "model": "HR-V",
+                "year": "2022",
+                "action": "olx://pricing?make=Honda&model=HR-V&year=2022"
+              }
+            ],
+            "popular": [
+              {
+                "id": "pop_1",
+                "brand": "Toyota",
+                "model": "Avanza",
+                "year": "2024",
+                "action": "olx://pricing?make=Toyota&model=Avanza&year=2024"
+              },
+              {
+                "id": "pop_2",
+                "brand": "Honda",
+                "model": "Brio",
+                "year": "2023",
+                "action": "olx://pricing?make=Honda&model=Brio&year=2023"
+              },
+              {
+                "id": "pop_3",
+                "brand": "Suzuki",
+                "model": "Ertiga",
+                "year": "2023",
+                "action": "olx://pricing?make=Suzuki&model=Ertiga&year=2023"
+              },
+              {
+                "id": "pop_4",
+                "brand": "Daihatsu",
+                "model": "Xenia",
+                "year": "2022",
+                "action": "olx://pricing?make=Daihatsu&model=Xenia&year=2022"
+              }
+            ]
+          },
+          "metadata": {
+            "style": {
+              "marginTop": "16",
+              "paddingTop": "",
+              "marginBottom": "16",
+              "paddingBottom": "0",
+              "paddingHorizontal": "16"
+            }
+          },
+          "errorState": null,
+          "dataLoadingContext": {
+            "loadingStrategy": "STATIC",
+            "sources": null
+          }
+        }
+      ],
+      "sections": null,
+      "metadata": {
+        "style": null,
+        "alignment": "horizontal",
+        "separator": false
+      }
+    }
+  ],
+  "metadata": {
+    "trackingDetails": {
+      "clickEvent": {
+        "name": "pricing_discovery_open"
+      },
+      "propertiesEvent": {
+        "category_id": 198,
+        "category_name": "mobil bekas"
+      }
+    }
+  },
+  "viewConfigName": "view-config-pricing-discovery-android"
+}
