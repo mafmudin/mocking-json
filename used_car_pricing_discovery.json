@@ -399,36 +399,6 @@
                 "year": "2022",
                 "action": "olx://pricing?make=Honda&model=HR-V&year=2022"
               }
-            ],
-            "popular": [
-              {
-                "id": "pop_1",
-                "brand": "Toyota",
-                "model": "Avanza",
-                "year": "2024",
-                "action": "olx://pricing?make=Toyota&model=Avanza&year=2024"
-              },
-              {
-                "id": "pop_2",
-                "brand": "Honda",
-                "model": "Brio",
-                "year": "2023",
-                "action": "olx://pricing?make=Honda&model=Brio&year=2023"
-              },
-              {
-                "id": "pop_3",
-                "brand": "Suzuki",
-                "model": "Ertiga",
-                "year": "2023",
-                "action": "olx://pricing?make=Suzuki&model=Ertiga&year=2023"
-              },
-              {
-                "id": "pop_4",
-                "brand": "Daihatsu",
-                "model": "Xenia",
-                "year": "2022",
-                "action": "olx://pricing?make=Daihatsu&model=Xenia&year=2022"
-              }
             ]
           },
           "metadata": {
